@@ -1,4 +1,8 @@
-# Cloudflare Pages (static site). Deploy with:  npm run deploy
+# Cloudflare Workers + Static Assets (también vale para el deploy automático de Git)
 name = "guionvoz-studio"
-pages_build_output_dir = "dist"
 compatibility_date = "2025-09-01"
+
+[assets]
+directory = "./dist"
+# Single-page app: cualquier ruta devuelve index.html
+not_found_handling = "single-page-application"
