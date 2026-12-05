@@ -1,0 +1,4 @@
+# Cloudflare Pages (static site). Deploy with:  npm run deploy
+name = "guionvoz-studio"
+pages_build_output_dir = "dist"
+compatibility_date = "2025-09-01"
